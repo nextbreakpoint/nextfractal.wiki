@@ -1,5 +1,4 @@
-Home
-https://nextbreakpoint.com/nextfractal.html
+Home [https://nextbreakpoint.com/nextfractal.html]
 
 Tutorial 
 https://nextbreakpoint.com/nextfractal-tutorial.html
