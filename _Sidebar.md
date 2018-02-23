@@ -1,7 +1,7 @@
-Home [https://nextbreakpoint.com/nextfractal.html]
+[Home](https://nextbreakpoint.com/nextfractal.html)
 
-Tutorial 
-https://nextbreakpoint.com/nextfractal-tutorial.html
+[Tutorial](https://nextbreakpoint.com/nextfractal-tutorial.html)
 
-Videos
-https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg
+[Gallery](https://nextbreakpoint.com/nextfractal-algorithmic-art.html)
+
+[Videos](https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg)
