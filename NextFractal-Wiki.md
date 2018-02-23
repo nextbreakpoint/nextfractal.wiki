@@ -1,4 +1,4 @@
-# Welcome to the NextFractal wiki!
+# Welcome to the NextFractal Wiki!
 
 NextFractal is an application for creating amazing fractal images and other algorithmically generated images. Each image is generated processing a script and some user provided parameters, depending on the selected grammar. NextFractal is currently able to interpret two grammars:
 
