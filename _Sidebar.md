@@ -1,4 +1,4 @@
-[Home](https://nextbreakpoint.com/nextfractal.html)
+[Website](https://nextbreakpoint.com/nextfractal.html)
 
 [Tutorial](https://nextbreakpoint.com/nextfractal-tutorial.html)
 
