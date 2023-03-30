@@ -249,4 +249,4 @@ An arithmetic expression has a numeric value, real or complex. It might contain 
 
 # Examples
 
-We have created some [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples) to demonstrate how to produce variants of the Mandelbrot Set using various technique for colouring the image.
+We have created some [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples) to demonstrate how to produce variants of the Mandelbrot Set using various techniques for colouring the image.
