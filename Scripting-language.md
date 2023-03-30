@@ -271,4 +271,4 @@ Mandelbrot set with two colors
     	}
     }
 
-https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png
+![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png)
