@@ -1,6 +1,6 @@
 Welcome to NextFractal Wiki! 
 
-This wiki provides the documentation about NextFractal. Any help is welcome to improve the documentation. 
+This Wiki provides the documentation about NextFractal. Any help is welcome to improve the documentation. 
 
 # Mandelbrot and Fractals
 
