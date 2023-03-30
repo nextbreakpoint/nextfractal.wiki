@@ -2,7 +2,7 @@ Welcome to NextFractal's Wiki! The Wiki provides the documentation about NextFra
 
 # Overview
 
-NextFractal is an application for creating fractals, and other algorithmically generated images. Images are generated from a script and some parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. 
+NextFractal is an application for creating fractals and other algorithmically generated images. Images are generated from a script and some parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. 
 
 # Requirements
 
