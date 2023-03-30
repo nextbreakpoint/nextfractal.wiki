@@ -4,7 +4,7 @@ This Wiki provides the documentation about NextFractal. Any help is welcome to i
 
 # Overview
 
-NextFractal is an application for exploring fractals, and other algorithmically generated images. Images are generated processing a script, and some other configurable parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. There is a video on YouTube which shows the main feature of the application. 
+NextFractal is an application for exploring fractals, and other algorithmically generated images. Images are generated processing a script, and some other configurable parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. There is a [video](https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg) on YouTube which shows the main feature of the application. 
 
 # Mandelbrot and Fractals
 
