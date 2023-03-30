@@ -36,8 +36,8 @@ You don't need to learn the scripting language to enjoy the examples provided wi
 
 Get started reading the documentation of [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language) and the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples).
 
-# Note about Context-Free 
+# Compatibility with Context-Free 
 
 ContextFree is a popular software for creating algorithmic art from scripts. The CFDG language describe an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG interpreter and rendering engine.
-Please note that the CFDG interpreter and the rendering engine are still under development, they are incomplete, they have bugs, and they don't perform well for all scripts. The rendering engine doesn't support animations at the moment.
+Please note that the CFDG interpreter and the rendering engine are still under development, they are incomplete, they have bugs, and they don't perform well for all scripts. Also, the rendering engine doesn't support animations at the moment.
 NextFractal is able to interpret CFDG scripts since version 2.0 and it should support the [same grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/grammar/CFDG.g4) as ContextFree 3.0.10. You can find a comprehensive documentation about the CFDG language on [www.contextfreeart.org](https://www.contextfreeart.org).
