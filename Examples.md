@@ -1,4 +1,4 @@
-Here are some examples of scripts for generating variant of the Mandelbrot Set using various technique for colouring the image.
+Here are some examples of scripts for generating variant of the Mandelbrot Set using various techniques for colouring the image.
 
 # Mandelbrot set with two colours
 
