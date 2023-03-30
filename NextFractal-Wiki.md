@@ -2,6 +2,10 @@ Welcome to NextFractal Wiki!
 
 This Wiki provides the documentation about NextFractal. Any help is welcome to improve the documentation. 
 
+# Overview
+
+NextFractal is an application for exploring fractals, and other algorithmically generated images. Images are generated processing a script, and some other configurable parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. There is a video on YouTube which shows the main feature of the application. 
+
 # Mandelbrot and Fractals
 
 The Fractals discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics.
