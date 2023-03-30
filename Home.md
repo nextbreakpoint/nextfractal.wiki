@@ -2,13 +2,11 @@ Welcome to NextFractal's Wiki! The Wiki provides the documentation about NextFra
 
 # Overview
 
-NextFractal is an application for creating fractals and other algorithmically generated images. Images are generated from a script and some parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. 
+NextFractal is an application for creating fractals and other algorithmically generated images. Images are generated from instructions contained in a script. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. 
 
-# Requirements
+# Installation
 
 NextFractal is free software, available for Mac, Windows, and Linux. Download the latest release from [GitHub](https://github.com/nextbreakpoint/nextfractal). No installation is required, just download the distribution, decompress the archive, and run the application to discover the beauty of the Mandelbrot Set and similar fractals.
-
-NextFractal has been tested on OS X (10.14 or later), Windows (7 or later), Linux/Debian (9 or later) and Linux/Fedora (28 or later). We recommend a machine with at least 4-cores CPU and 4Gb RAM.
 
 # Instructions
 
