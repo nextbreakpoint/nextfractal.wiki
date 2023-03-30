@@ -246,7 +246,3 @@ An arithmetic expression has a numeric value, real or complex. It might contain 
 | e | Euler constant |
 | pi | Pythagoras constant |
 | 2pi | 2 * pi |
-
-# Examples
-
-We have created some [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples) to demonstrate how to produce variants of the Mandelbrot Set using various techniques for colouring the image.
