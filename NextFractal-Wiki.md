@@ -1,6 +1,6 @@
-Welcome to NextFractal Wiki! 
+Welcome to NextFractal Wiki! The Wiki provides the documentation about NextFractal. 
 
-This Wiki provides the documentation about NextFractal. Any help is welcome to improve the documentation. 
+Any help is welcome to improve the documentation. 
 
 # Overview
 
