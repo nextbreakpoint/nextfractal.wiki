@@ -35,7 +35,7 @@ NextFractal follows that tradition and provides tools for exploring the Mandelbr
 
 The language is quite simple but powerful. We can define color palettes and orbit traps, we can use expressions to compute colors, we can use rules to create layers with variable opacity, and we can define time dependent values. You don't need to learn the scripting language to enjoy the examples provided with NextFractal, but if you do, then it is a lot of fun creating your own fractals. The only limit is your imagination.
 
-We have created a simple tutorial which shows the various techniques for generating images. You only need to have basic computer programming skills and some math knowledge. Get started reading the documentation of the [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language) and the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples). 
+We have created a simple tutorial which shows the various techniques for generating images. You only need to have basic computer programming skills and some math knowledge. Get started reading the documentation of the [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language) and looking at the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples). 
 
 The most advanced users can find the [complete grammar specification](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.mandelbrot/src/main/java/com/nextbreakpoint/nextfractal/mandelbrot/dsl/grammar/Mandelbrot.g4) in the repository.
 
