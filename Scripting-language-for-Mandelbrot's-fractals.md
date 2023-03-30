@@ -1,4 +1,4 @@
-NextFractal is currently able to interpret two scripting languages: Mandelbrot and CFDG. Mandelbrot is a domain specific language for creating images of the Mandelbrot’s set (and its variants, such as Julia and Fatou sets). CFDG which is a context-free grammar for creating images by an iterative process.
+NextFractal is currently able to interpret two scripting languages: Mandelbrot and CFDG. Mandelbrot is a domain specific language for creating images of the Mandelbrot’s set (and its variants, such as Julia and Fatou sets). CFDG is a context-free grammar for creating images by an iterative process.
 
 This is the documentation for the Mandelbrot language
 
