@@ -28,7 +28,7 @@ NextFractal supports few keystroke commands. Those commands are:
 | O | Show or hide orbit |
 | P | Show or hide preview |
 
-# Mandelbrot and Fractals
+# Mandelbrot and other Fractals
 
 The Fractals discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics.
 NextFractal follows that tradition and provides tools for exploring the Mandelbrot set and its variants (the Julia and Fatou sets). Each fractal is generated from a script, which contains the instructions for computing the image. The instructions are written using a domain specific language for computing orbits and colors. The language is quite simple but powerful. We can define color palettes and orbit traps, we can use expressions to compute colors, we can use rules to create layers with variable opacity, and we can define time dependent values.
@@ -36,7 +36,7 @@ You don't need to learn the scripting language to enjoy the examples provided wi
 
 Get started reading the documentation of [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language) and the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples).
 
-# Context-Free (Experimental)
+# Note on Context-Free 
 
 ContextFree is a popular software for creating algorithmic art from scripts. The CFDG language describe an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG interpreter and rendering engine.
 Please note that the CFDG interpreter and the rendering engine are still under development, they are incomplete, they have bugs, and they don't perform well for all scripts. Also, the rendering engine doesn't support animations at the moment.
