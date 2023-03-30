@@ -1,6 +1,6 @@
 NextFractal is currently able to interpret two scripting languages: Mandelbrot and CFDG. Mandelbrot is a domain specific language for creating images of the Mandelbrot’s set (and its variants, such as Julia and Fatou sets). CFDG is a context-free grammar for creating images by an iterative process.
 
-This is the documentation for the Mandelbrot language
+# The Mandelbrot Language
 
 Each script begins with a fractal block which contains two mandatory blocks, orbit and color. The orbit block defines the algorithm to be used for computing the orbit for each point of the complex plane, or pixel of the screen if you prefer. The color block defines the algorithm to be used for computing the color of the point or pixel. Each one of those blocks have its own isolated variables scope, but we can export variables from orbit's scope to color's scope. Typically we export the right amount of variables required to compute the color (to limit the amount of memory required to process the image).
 
@@ -246,3 +246,29 @@ An arithmetic expression has a numeric value, real or complex. It might contain 
 | e | Euler constant |
 | pi | Pythagoras constant |
 | 2pi | 2 * pi |
+
+# Examples
+
+Mandelbrot set with two colors
+
+    fractal {
+    	// Set region margins to left=-3.0, bottom=-1.5, right=0.0, top=1.5
+    	// Declare state vector as [x,n] where x and n are built-in variables
+    	orbit [<-3.0,-1.5>,<0.0,1.5>] [x,n] {
+    		// Iterate for n from 0 to 200 stopping when mod2(x) > 4
+    		loop [0, 200] (mod2(x) > 4) {
+    			// Declare orbit equation where x is a state variable and w is current point of region
+    			x = x * x + w;
+    		}
+    	}
+    	// Set background color to alpha=1, red=1, green=1, blue=1
+    	color [(1,1,1,1)] {
+    		// Apply rule when n > 0 and set opacity to 1.0
+    		rule (n > 0) [1.0] {
+    			// Set color components to alpha=1, red=0, green=0, blue=0
+    			1,0,0,0
+    		}
+    	}
+    }
+
+https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png
