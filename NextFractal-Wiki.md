@@ -34,6 +34,8 @@ The Fractals discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Ben
 NextFractal follows that tradition and provides tools for exploring the Mandelbrot set and its variants (the Julia and Fatou sets). Each fractal is generated from a script, which contains the instructions for computing the image. The instructions are written using a domain specific language for computing orbits and colors. The language is quite simple but powerful. We can define color palettes and orbit traps, we can use expressions to compute colors, we can use rules to create layers with variable opacity, and we can define time dependent values.
 You don't need to learn the scripting language to enjoy the examples provided with NextFractal, but if you do, then it is a lot of fun creating your own fractals. We have created a simple tutorial which shows the various techniques for generating images. You only need to have basic computer programming skills and some math knowledge. The most advanced users can find the complete grammar specification.
 
+See the documentation about the [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language)
+
 # Note about Context-Free 
 
 ContextFree is a popular software for creating algorithmic art from scripts. The CFDG language describe an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG interpreter and rendering engine.
