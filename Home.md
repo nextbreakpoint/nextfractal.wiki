@@ -4,11 +4,11 @@ Any help to improve the documentation is welcome.
 
 # Overview
 
-NextFractal is an application for exploring fractals, and other algorithmically generated images. Images are generated processing a script, and some other configurable parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. 
+NextFractal is an application for creating fractals, and other algorithmically generated images. Images are generated from a script and some parameters. NextFractal provides tools for rendering fractals, creating time-based and event-based animations, organising images, and exporting images and animations. 
 
 # Requirements
 
-NextFractal is free software, available for Mac, Windows, and Linux. Download the latest release from [GitHub](https://github.com/nextbreakpoint/nextfractal). No installation is required, just decompress the archive, run the application and discover the beauty of the Mandelbrot Set and similar fractals, and start making algorithmic art.
+NextFractal is free software, available for Mac, Windows, and Linux. Download the latest release from [GitHub](https://github.com/nextbreakpoint/nextfractal). No installation is required, just download the distribution, decompress the archive, and run the application to discover the beauty of the Mandelbrot Set and similar fractals.
 NextFractal has been tested on OS X (10.14 or later), Windows (7 or later), Linux/Debian (9 or later) and Linux/Fedora (28 or later). We recommend a machine with at least 4-cores CPU and 4Gb RAM.
 
 # Instructions
@@ -32,9 +32,9 @@ NextFractal supports few keystroke commands. Those commands are:
 
 The Fractals discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics.
 NextFractal follows that tradition and provides tools for exploring the Mandelbrot set and its variants (the Julia and Fatou sets). Each fractal is generated from a script, which contains the instructions for computing the image. The instructions are written using a domain specific language for computing orbits and colors. The language is quite simple but powerful. We can define color palettes and orbit traps, we can use expressions to compute colors, we can use rules to create layers with variable opacity, and we can define time dependent values.
-You don't need to learn the scripting language to enjoy the examples provided with NextFractal, but if you do, then it is a lot of fun creating your own fractals. We have created a simple tutorial which shows the various techniques for generating images. You only need to have basic computer programming skills and some math knowledge. The most advanced users can find the complete grammar specification.
+You don't need to learn the scripting language to enjoy the examples provided with NextFractal, but if you do, then it is a lot of fun creating your own fractals. We have created a simple tutorial which shows the various techniques for generating images. You only need to have basic computer programming skills and some math knowledge. The most advanced users can find the complete grammar specification in the repository.
 
-See the documentation about the [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language).
+Get started reading the documentation of [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language) and the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples).
 
 # Note about Context-Free 
 
