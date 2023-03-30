@@ -1,3 +1,7 @@
+Welcome to NextFractal Wiki! 
+
+This wiki provides the documentation about NextFractal. Any help is welcome to improve the documentation. 
+
 # Mandelbrot and Fractals
 
 The Fractals discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics.
