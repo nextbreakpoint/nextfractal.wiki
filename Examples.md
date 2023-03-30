@@ -24,7 +24,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot Set u
 
 ![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png)
 
-# Basic image with gradient
+# Image with simple gradient
 
     fractal {
     	// Set region margins to left=-3.0, bottom=-1.5, right=0.0, top=1.5
@@ -53,4 +53,4 @@ Here are some examples of scripts for generating variant of the Mandelbrot Set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-gradient/512.png)
+![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-simple-gradient/512.png)
