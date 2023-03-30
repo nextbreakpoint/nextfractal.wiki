@@ -1,6 +1,6 @@
 Here are some examples of scripts for generating variant of the Mandelbrot Set using various techniques for colouring the image.
 
-# Use two colours only
+# Basic image with two colours
 
     fractal {
     	// Set region margins to left=-3.0, bottom=-1.5, right=0.0, top=1.5
