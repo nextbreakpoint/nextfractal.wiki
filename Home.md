@@ -27,7 +27,7 @@ NextFractal supports few keystroke commands. Those commands are:
 | O | Show or hide orbit |
 | P | Show or hide preview |
 
-# Mandelbrot and other Fractals
+# Mandelbrot and the Fractals
 
 The Fractals discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics.
 
@@ -39,7 +39,7 @@ We have created a simple tutorial which shows the various techniques for generat
 
 The most advanced users can find the [complete grammar specification](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.mandelbrot/src/main/java/com/nextbreakpoint/nextfractal/mandelbrot/dsl/grammar/Mandelbrot.g4) in the repository.
 
-# Note on Context-Free 
+# Note about Context-Free 
 
 ContextFree is a popular software for creating algorithmic art from scripts. The CFDG language describe an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG interpreter and rendering engine.
 
