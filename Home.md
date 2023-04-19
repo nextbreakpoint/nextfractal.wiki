@@ -8,7 +8,7 @@ NextFractal is an application for creating fractals and other algorithmically ge
 
 NextFractal is free software, available for Mac, Windows, and Linux. Download the latest release from [GitHub](https://github.com/nextbreakpoint/nextfractal). 
 
-No installation is required. Just download the distribution, decompress the archive, and run the application to discover the beauty of the Mandelbrot Set and similar fractals.
+No installation is required. Just download the distribution, decompress the archive, and run the application.
 
 # Instructions
 
