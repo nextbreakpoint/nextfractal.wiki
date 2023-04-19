@@ -12,7 +12,7 @@ No installation is required. Just download the distribution, decompress the arch
 
 # Instructions
 
-NextFractal's user interface is very easy to use. Watch the [video](https://www.youtube.com/watch?v=uU1p7u-B2Kg) about NextFractal 2.0 on the YouTube [channel](https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg) for a demonstration. 
+NextFractal's user interface is very easy to use. Watch the [video](https://www.youtube.com/watch?v=uU1p7u-B2Kg) about NextFractal on the YouTube [channel](https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg) for a demonstration. 
 
 NextFractal supports few keystroke commands. Those commands are:
 
