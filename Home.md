@@ -12,7 +12,7 @@ No installation is required. Just download the distribution, decompress the arch
 
 # Instructions
 
-NextFractal is very easy to use. Watch the [video](https://www.youtube.com/watch?v=uU1p7u-B2Kg) about NextFractal on the YouTube [channel](https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg) for a demonstration. See the [tutorial](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language-tutorial) for information about the scripting language, or have a look at the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples).
+NextFractal is very easy to use. Watch the [video](https://www.youtube.com/watch?v=uU1p7u-B2Kg) about NextFractal on the YouTube [channel](https://www.youtube.com/channel/UCbchUKkILioc4ju9g7GNMBg) for a demonstration. See the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples) or the [tutorial](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language-tutorial) for information about the scripting language.
 
 NextFractal supports few keystroke commands. Those commands are:
 
