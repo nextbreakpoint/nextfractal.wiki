@@ -41,8 +41,8 @@ The most advanced users can find the [complete grammar specification](https://ra
 
 # Note about Context-Free 
 
-[ContextFree](https://www.contextfreeart.org) is a popular software for creating algorithmic art. NextFractal is able to interpret CFDG scripts since version 2.0. Just select the CFDG grammar instead of Mandelbrot grammar in the metadata editor.
+[ContextFree](https://www.contextfreeart.org) is a popular software for creating algorithmic art.
 
-The CFDG language describes an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG parser and renderer. Please note that the CFDG parser and renderer are still under development. They are stable but not all features are completed.
+The CFDG language describes an iterative process for drawing geometric shapes. NextFractal is able to interpret CFDG scripts since version 2.0. Just select the CFDG grammar instead of Mandelbrot grammar in the metadata editor. Please note that the CFDG parser and renderer are still under development. They are stable but not all features are completed yet.
 
 NextFractal implements a [grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/grammar/CFDG.g4) which is compatible with ContextFree 3.4.1. You can find a comprehensive documentation about the CFDG language on [www.contextfreeart.org](https://www.contextfreeart.org). Please [report](https://github.com/nextbreakpoint/nextfractal/issues) any discrepancy you find between the two grammars.
