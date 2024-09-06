@@ -37,13 +37,13 @@ The language is quite simple but powerful. We can define color palettes and orbi
 
 We have created a simple tutorial which shows the various techniques for generating images. You only need to have basic computer programming skills and some math knowledge. Get started reading the documentation of the [scripting language](https://github.com/nextbreakpoint/nextfractal/wiki/Scripting-language-tutorial) and looking at the [examples](https://github.com/nextbreakpoint/nextfractal/wiki/Examples). 
 
-The most advanced users can find the [complete grammar specification](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.mandelbrot/src/main/java/com/nextbreakpoint/nextfractal/mandelbrot/dsl/grammar/Mandelbrot.g4) in the repository.
+The most advanced users can find the [complete grammar specification](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.mandelbrot/src/main/java/com/nextbreakpoint/nextfractal/mandelbrot/dsl/parser/Mandelbrot.g4) in the repository.
 
 # Note about Context-Free 
 
 [ContextFree](https://github.com/MtnViewJohn/context-free) is a popular software for creating algorithmic art.
 
-NextFractal implements a [grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/grammar/CFDG.g4) which is compatible with ContextFree 3.4.1. 
+NextFractal implements a [grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/parser/ContextFree.g4) which is compatible with ContextFree 3.4.1. 
 
 The CFDG language describes an iterative process for drawing geometric shapes. NextFractal is able to interpret CFDG scripts since version 2.0. Just select the CFDG grammar instead of Mandelbrot grammar in the metadata editor. Please note that the CFDG parser and renderer are still under development. They are stable but not all features are completed yet.
 
