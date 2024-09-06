@@ -22,7 +22,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png)
+![test](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png)
 
 # Image with simple gradient
 
