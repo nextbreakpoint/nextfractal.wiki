@@ -41,7 +41,7 @@ The most advanced users can find the [complete grammar specification](https://ra
 
 # Note about Context-Free 
 
-[ContextFree](https://www.contextfreeart.org) is a popular software for creating algorithmic art.
+[ContextFree](https://github.com/MtnViewJohn/context-free) is a popular software for creating algorithmic art.
 
 NextFractal implements a [grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/grammar/CFDG.g4) which is compatible with ContextFree 3.4.1. 
 
