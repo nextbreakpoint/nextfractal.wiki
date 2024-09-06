@@ -41,8 +41,8 @@ The most advanced users can find the [complete grammar specification](https://ra
 
 # Note about Context-Free 
 
-ContextFree is a popular software for creating algorithmic art from scripts. The CFDG language describe an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG interpreter and rendering engine.
+ContextFree is a popular software for creating algorithmic art. NextFractal is able to interpret CFDG scripts since version 2.0. 
 
-Please note that the CFDG interpreter and the rendering engine are still under development, they are incomplete, they have bugs, and they don't perform well for all scripts. Also, the rendering engine doesn't support animations at the moment.
+The CFDG language describes an iterative process for drawing geometric shapes. NextFractal provides an implementation of a CFDG parser and renderer. Please note that the CFDG parser and renderer are still under development. They are stable but not all features are completed.
 
-NextFractal is able to interpret CFDG scripts since version 2.0 and it support a [grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/grammar/CFDG.g4) which is very similar to the grammar of ContextFree 3.0.10. You can find a comprehensive documentation about the CFDG language on [www.contextfreeart.org](https://www.contextfreeart.org). Please [report](https://github.com/nextbreakpoint/nextfractal/issues) any discrepancy you find between the two grammars.
+NextFractal implements a [grammar](https://raw.githubusercontent.com/nextbreakpoint/nextfractal/master/com.nextbreakpoint.nextfractal.contextfree/src/main/java/com/nextbreakpoint/nextfractal/contextfree/dsl/grammar/CFDG.g4) which is compatible with ContextFree 3.4.1. You can find a comprehensive documentation about the CFDG language on [www.contextfreeart.org](https://www.contextfreeart.org). Please [report](https://github.com/nextbreakpoint/nextfractal/issues) any discrepancy you find between the two grammars.
