@@ -22,7 +22,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-two-colors/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-with-two-colors/512.png)
 
 # Image with simple gradient
 
@@ -53,7 +53,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-simple-gradient/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-with-simple-gradient/512.png)
 
 # Image with binary decomposition
 
@@ -85,7 +85,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-with-binary-decomposition/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-with-binary-decomposition/512.png)
 
 # Combine gradient with non linear function
 
@@ -124,7 +124,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-combine-gradient-with-non-linear-function/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-combine-gradient-with-non-linear-function/512.png)
 
 # Derive colour from modulus of state variable
 
@@ -152,7 +152,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-derive-color-from-modulus-of-state-variable/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-derive-color-from-modulus-of-state-variable/512.png)
 
 # Derive colour from phase of state variable
 
@@ -180,7 +180,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-derive-color-from-phase-of-state-variable/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-derive-color-from-phase-of-state-variable/512.png)
 
 # Use opacity to compose rules
 
@@ -214,7 +214,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }  
 
-![](https://images.nextbreakpoint.com/tutorial/example-use-opacity-to-compose-rules/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-use-opacity-to-compose-rules/512.png)
 
 # Assign value to colour component
 
@@ -249,7 +249,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }  
 
-![](https://images.nextbreakpoint.com/tutorial/example-assign-value-to-color-component/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-assign-value-to-color-component/512.png)
 
 # Assign value to alpha component
 
@@ -284,7 +284,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-assign-value-to-alpha-component/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-assign-value-to-alpha-component/512.png)
 
 # Use expression to activate rule
 
@@ -330,7 +330,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }  
 
-![](https://images.nextbreakpoint.com/tutorial/example-use-expression-to-activate-rule/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-use-expression-to-activate-rule/512.png)
 
 # Use state variables in rule expression
 
@@ -402,7 +402,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-use-state-variables-in-rule-expression/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-use-state-variables-in-rule-expression/512.png)
 
 # Use state variables in color expression
 
@@ -452,7 +452,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-use-state-variables-in-color-expression/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-use-state-variables-in-color-expression/512.png)
 
 # Use simple orbit trap
 
@@ -489,7 +489,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-use-simple-orbit-trap/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-use-simple-orbit-trap/512.png)
 
 # Use multiple orbit traps
 
@@ -534,7 +534,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-use-multiple-orbit-traps/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-use-multiple-orbit-traps/512.png)
 
 # Mandelbrot set of high power of z
 
@@ -561,7 +561,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }    
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-of-high-power-of-z/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-of-high-power-of-z/512.png)
 
 # Mandelbrot set of rational power of z
 
@@ -588,7 +588,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-of-rational-power-of-z/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-of-rational-power-of-z/512.png)
 
 # Mandelbrot set of trigonometric function sin(z)
 
@@ -636,7 +636,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-of-sin-of-z/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-of-sin-of-z/512.png)
 
 # Mandelbrot set of trigonometric function cos(z)
 
@@ -677,7 +677,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-of-cos-of-z/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-of-cos-of-z/512.png)
 
 # Mandelbrot set of trigonometric function exp(z)
 
@@ -715,7 +715,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-mandelbrot-set-of-exp-of-z/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-mandelbrot-set-of-exp-of-z/512.png)
 
 # Newton-Raphson equation
 
@@ -760,7 +760,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-newton-raphson-equation/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-newton-raphson-equation/512.png)
 
 # Mandelbrot set of Magnetism equation I
 
@@ -795,7 +795,7 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-magnetism-equation-1/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-magnetism-equation-1/512.png)
 
 # Mandelbrot set of Magnetism equation II
 
@@ -834,4 +834,4 @@ Here are some examples of scripts for generating variant of the Mandelbrot set u
     	}
     }
 
-![](https://images.nextbreakpoint.com/tutorial/example-magnetism-equation-2/512.png)
+![](https://images.nextbreakpoint.com/nextfractal/tutorial/example-magnetism-equation-2/512.png)
