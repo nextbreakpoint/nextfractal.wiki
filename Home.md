@@ -29,7 +29,7 @@ NextFractal supports few keystroke commands. Those commands are:
 
 # Mandelbrot and Fractals
 
-The Fractal Geometry discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics. Fractals has become very popular on the Internet, and there are many different ways of producing beautiful images.
+The Fractal Geometry created by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics. Fractals has become very popular on the Internet, and there are many different ways of producing beautiful images.
 
 NextFractal follows that tradition and provides tools for exploring the Mandelbrot set and its variants (the Julia and Fatou sets). Each fractal is generated from a script, which contains the instructions for computing the image. The instructions are written using a domain specific language for computing orbits and colors. 
 
