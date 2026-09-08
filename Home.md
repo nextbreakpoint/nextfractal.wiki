@@ -27,7 +27,7 @@ NextFractal supports few keystroke commands. Those commands are:
 | O | Show or hide orbit |
 | P | Show or hide preview |
 
-# Mandelbrot and the Fractals
+# Mandelbrot and Fractals
 
 The Fractal Geometry discovered by [Benoit Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) and the homonymous Mandelbrot set are one of the scientific subjects which has inspired the creativity of many people since the diffusion of personal computers capable of advanced computer graphics. Fractals has become very popular on the Internet, and there are many different ways of producing beautiful images.
 
